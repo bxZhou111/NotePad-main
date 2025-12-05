@@ -34,5 +34,6 @@ google-services.json
 *.hprof
 
 # 项目排除路径
-/app/
-/gradle/
+#/app/
+#/gradle/
+#/app/
